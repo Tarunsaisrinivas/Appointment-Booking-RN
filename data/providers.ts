@@ -1,0 +1,38 @@
+export const providers = [
+  {
+    id: 1,
+    name: "Dr. Sharma",
+    category: "Doctor",
+    image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=200",
+    slots: ["10:00 AM", "11:00 AM", "2:00 PM", "3:00 PM", "4:00 PM"],
+    rating: 4.8,
+    reviews: 120,
+  },
+  {
+    id: 2,
+    name: "Salon Elite",
+    category: "Salon",
+    image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=200",
+    slots: ["1:00 PM", "3:00 PM", "5:00 PM", "6:00 PM", "7:00 PM"],
+    rating: 4.9,
+    reviews: 85,
+  },
+  {
+    id: 3,
+    name: "Fitness Pro",
+    category: "Gym Trainer",
+    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=200",
+    slots: ["7:00 AM", "8:00 AM", "9:00 AM", "5:00 PM", "6:00 PM"],
+    rating: 4.7,
+    reviews: 200,
+  },
+  {
+    id: 4,
+    name: "Sparkle Cleaners",
+    category: "Cleaning Service",
+    image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=200",
+    slots: ["9:00 AM", "11:00 AM", "2:00 PM", "4:00 PM"],
+    rating: 4.6,
+    reviews: 67,
+  },
+];
